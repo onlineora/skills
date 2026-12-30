@@ -1,6 +1,6 @@
 # Onlineora for AI agents
 
-[Onlineora](https://onlineora.in/) builds business apps and websites, and does local SEO and digital marketing, for businesses in India and worldwide.
+[Onlineora](https://onlineora.in/) builds websites and business applications, and does local SEO and digital marketing, for any business in India and worldwide. It also helps students build their projects.
 
 This repository has three skills for AI agents. It holds no website or client code.
 
