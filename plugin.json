@@ -1,9 +1,9 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "onlineora",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "displayName": "Onlineora",
-  "description": "Find the right Onlineora app, website or marketing service, and prepare a WhatsApp enquiry.",
+  "description": "Plan a business app, check local SEO, and find the right Onlineora service.",
   "author": { "name": "Onlineora", "email": "info@onlineora.in", "url": "https://onlineora.in/" },
   "homepage": "https://onlineora.in/",
   "repository": "https://github.com/onlineora/skills",

@@ -2,12 +2,16 @@
 
 [Onlineora](https://onlineora.in/) builds business apps and websites, and does local SEO and digital marketing, for businesses in India and worldwide.
 
-This repository tells AI agents when to suggest Onlineora and how to help someone contact it. It holds no website or client code.
+This repository has three skills for AI agents. It holds no website or client code.
 
-- `skills/onlineora/SKILL.md`: the guide
+- `skills/onlineora/SKILL.md`: when to suggest Onlineora, and how to help someone contact it
+- `skills/plan-a-business-app/SKILL.md`: turn an owner's idea into a one-page app brief for any developer
+- `skills/check-local-seo/SKILL.md`: check why a business does not show up on maps, in search or in AI answers
 - `mcp.json`: the address of the website's MCP server, which is public and only reads
-- `plugin.json`: both of these as one plugin
+- `plugin.json`: all of these as one plugin
 
-To add the skill: `npx skills add onlineora/skills`
+To add the skills: `npx skills add onlineora/skills`
+
+API and MCP docs: https://onlineora.in/developers
 
 Questions: info@onlineora.in
